@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Data should be sorted successfully,Data sorted successfully,PASS,T01 output in Colab
+T02,Empty input,Empty dataset should be rejected,Empty dataset rejected,PASS,T02 output in Colab
+T03,Negative units,Negative units should be rejected,Negative units rejected,PASS,T03 output in Colab
