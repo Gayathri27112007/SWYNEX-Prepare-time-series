@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Forecast predictions should be generated,Predictions generated successfully,PASS,Baseline output CSV
+T02,Missing or empty input,Empty dataset should be detected,Empty dataset detected,PASS,Empty dataset check
+T03,Constraint violation - invalid date,Invalid date should be detected,Invalid date detected,PASS,Invalid date parsing check
