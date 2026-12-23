@@ -1,0 +1,4 @@
+Test_ID,Test_Case,Expected,Observed,Status
+T01,Normal input,21 valid predictions,21 valid predictions,PASS
+T02,Empty input,0 predictions,0 predictions,PASS
+T03,Missing units column,Error detected,KeyError detected,PASS
